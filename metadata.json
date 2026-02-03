@@ -1,0 +1,7 @@
+{
+  "name": "KarmaStars: Vidas Pasadas",
+  "description": "Una aplicación mística que utiliza inteligencia artificial y astrología kármica para explorar las huellas de tus vidas pasadas a través de tu carta natal.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
